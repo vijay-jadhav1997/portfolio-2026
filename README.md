@@ -89,12 +89,36 @@ Educational network managing school operations and franchise systems across Indi
 
 ## 🏢 Professional Experience
 
-### 💼 **Full Stack Software Engineer | Techsunset (Bengaluru, India)**
-🗓️ *Apr 2022 – Oct 2025* | Remote  
-- Delivered scalable full-stack applications using **React.js, Node.js, Next.js, and TypeScript**.  
-- Built secure REST APIs, modular UI components, and cloud-deployed services on AWS.  
-- Collaborated in an Agile team using GitHub, Jira, and CI/CD pipelines.  
-- Focused on clean architecture, reusability, and high performance across projects.  
+### 💼 **Open Source Full Stack Contributor | VeoLMS (Remote)**
+🗓️ *Sep 2026 – Nov 2026* · Part-time · Remote  
+- Investigated and Patched critical authentication, concurrency, and session management vulnerabilities (Issue #272) in a production open-source LMS platform.  
+- Engineered single-use server nonces for Google One Tap sign-in (PR #301).  
+- Developed Single-Stream Playback Concurrency Control (PR #279).  
+- Implemented Step-Up Session Verification (PR #307).  
+
+### 💼 **Software Developer | NADSOFT IT Solution (Pune, India)**
+🗓️ *Nov 2025 – Aug 2026* · Full-time · On-site  
+📍 Pune District, Maharashtra, India  
+- Contributed to the development and maintenance of Deposyt, a multi-tenant SaaS e-commerce platform built using Node.js, Express.js, Medusa.js, Next.js, PostgreSQL, Redis, and AWS.  
+- Implemented Shopify integration using OAuth 2.0, Shopify GraphQL APIs, and webhooks to support store connectivity and e-commerce data synchronization.  
+- Integrated AWS SQS for asynchronous Shopify webhook processing and reliable order synchronization workflows across multiple stores.  
+- Optimized Sales Reports API performance, reducing response time from 6–10 seconds to approximately 2–4 seconds (60–70% faster) through PostgreSQL query optimization, more efficient filtering of complex datasets, and response data optimization.  
+- Worked on multiple payment gateway integrations, including Stripe and Dejavoo, and contributed to subscription and sales reporting functionalities.  
+- Handled production debugging, investigated application issues, resolved bugs, participated in code reviews, and supported deployments.  
+- Took on additional Team Lead responsibilities for the final four months, coordinating a four-member team, gathering client requirements, defining features, creating development tickets, reviewing code, and tracking delivery progress.  
+- Collaborated with US-based technical and business stakeholders to understand requirements, discuss application issues, and coordinate feature development and delivery.  
+
+### 💼 **Full Stack Developer | Techsunset (Bengaluru, India)**
+🗓️ *Apr 2022 – Oct 2025* | Bangaluru  
+- Developed and maintained end-to-end web application features using JavaScript, TypeScript, React.js, Next.js, Node.js, and Express.js across multiple projects.  
+- Designed and maintained REST APIs, implemented backend business logic, integrated third-party services, and developed reusable backend components.  
+- Designed database schemas, managed data models, and optimized queries using MongoDB, PostgreSQL, and Redis to improve application performance and reliability.  
+- Built responsive and reusable UI components using React.js and Next.js, focusing on user experience, frontend performance, and SEO.  
+- Managed cloud infrastructure and application deployments using AWS (EC2, S3, IAM, CloudFront, Lambda, and SQS), Docker, GitHub Actions, Nginx, and PM2.  
+- Coordinated directly with clients and stakeholders to gather requirements, understand business needs, define features, estimate development efforts, and plan implementation.  
+- Managed client communication and development updates, shared progress, clarified technical requirements, addressed feedback, and coordinated feature delivery.  
+- Followed Git-based development workflows, including branching, pull requests, code reviews, debugging, and merge conflict resolution.  
+- Monitored and maintained production applications, resolved technical issues, fixed bugs, and implemented performance and stability improvements.  
 
 ---
 
@@ -113,7 +137,7 @@ Educational network managing school operations and franchise systems across Indi
 ## 🤝 Let’s Connect
 
 - 📧 **Email:** [vijay.jadhav1997.dev@gmail.com](mailto:vijay.jadhav1997.dev@gmail.com)  
-- 🌐 **Portfolio:** [https://vijay-jadhav1997.netlify.app](https://vijay-jadhav1997.netlify.app)  
+- 🌐 **Portfolio:** [https://vijayjadhav.com](https://vijayjadhav.com)  
 - 💼 **LinkedIn:** [linkedin.com/in/vijay-jadhav1997](https://linkedin.com/in/vijay-jadhav1997)  
 - 🧑‍💻 **GitHub:** [github.com/vijay-jadhav1997](https://github.com/vijay-jadhav1997)  
 - 📱 **Contact:** +91 9112872176  

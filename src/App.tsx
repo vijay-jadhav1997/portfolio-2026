@@ -29,8 +29,8 @@ const App = () => {
       localStorage.setItem('user', JSON.stringify(true))
       timer = setTimeout(()=>{
         const a = document.createElement('a')
-        a.href = '/Vijay_Jadhav_Software_Developer_Engineer_Resume.pdf'
-        a.download = '/Vijay_Jadhav_Software_Developer_Engineer_Resume.pdf'
+        a.href = '/Vijay_Jadhav_Software_Engineer_Developer_Resume.pdf'
+        a.download = '/Vijay_Jadhav_Software_Engineer_Developer_Resume.pdf'
         a.click()
       }, 15000)
     }
