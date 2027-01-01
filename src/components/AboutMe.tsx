@@ -41,7 +41,7 @@ const AboutMe = () => {
               .
             </h2>
             <p className="text-gray-300 text-lg">
-              Having 4+ years of experience in building, optimizing, and deploying scalable web applications. Skilled in React.js, Next.js, Node.js, TypeScript, and MongoDB. Adept in cloud platforms (AWS), containerization (Docker, Kubernetes), and CI/CD. Focused on creating efficient, high-performance, secure, robust and reliable web solutions aligned with modern development standards. Collaborative, agile-driven developer committed to clean code, system reliability, and continuous learning
+              Having 4+ years of experience in building, optimizing, and deploying scalable web applications. Skilled in React.js, Next.js, Node.js, TypeScript, PostgreSQL, Redis and MongoDB. Adept in cloud platforms (AWS), containerization (Docker, Kubernetes), and CI/CD. Focused on creating efficient, high-performance, secure, robust and reliable web solutions aligned with modern development standards. Collaborative, agile-driven developer committed to clean code, system reliability, and continuous learning
             </p>
             {/* <p className="text-gray-300 text-lg">I have more than three years of experience with MERN stack. And I can Design Your web application.</p> */}
           </div>
@@ -159,6 +159,81 @@ const AboutMe = () => {
             Experience & Education
           </h2>
           <div className="mt-6 space-y-6 sm:space-y-8 md:mt-8 sm:mt-6 lg:mt-8">
+            <motion.div
+              initial={{opacity: 0, x: 0, y: 50}}
+              whileInView={{opacity: 1, x: 0, y: 0}}
+              transition={{duration: 0.5, ease: "easeOut", delay: 0.5}}
+            >
+              <Tilt
+                tiltMaxAngleX={2}
+                tiltMaxAngleY={3}
+                scale={1.0001}
+              >
+                <GradientBorder glow="bottom-left">
+                  <div className="w-full group p-8 bg-gradient-to-br from-[#00131f] md:to-[#123354]  hover:to-[#1a3f64] to-[#1a3f64] transition-all duration-200 rounded-md border md:border-[#062539] hover:border-blue-500/60 border-blue-500/60">
+                    <div className="space-y-0.5 mb-2">
+                      <h6 className="text-2xl text-transparent font-bold capitalize bg-gradient-to-r from-blue-500 via-sky-400 to-green-400 bg-clip-text">Open Source Contributor</h6>
+                      <p className="text-xl text-gray-100">
+                        VeoLMS - Remote
+                      </p>
+                      <p className="text-gray-400 group-hover:text-gray-300 text-lg italic">
+                        Sep 2026 – Nov 2026
+                      </p>
+                    </div>
+                    <ul className="text-gray-300 mt-3 text-lg list-disc space-y-2">
+                      <li>
+                        Investigated and Patched critical authentication, concurrency, and session management vulnerabilities (
+                        <a
+                          href="https://github.com/veolms/veolms/issues/272"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-blue-400 hover:text-blue-300 underline decoration-blue-400/60 underline-offset-2"
+                        >
+                          Issue #272
+                        </a>
+                        ) in a production open-source LMS platform.
+                      </li>
+                      <li>
+                        Engineered single-use server nonces for Google One Tap sign-in (
+                        <a
+                          href="https://github.com/veolms/veolms/pull/301"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-blue-400 hover:text-blue-300 underline decoration-blue-400/60 underline-offset-2"
+                        >
+                          PR #301
+                        </a>
+                        ).
+                      </li>
+                      <li>
+                        Developed Single-Stream Playback Concurrency Control (
+                        <a
+                          href="https://github.com/veolms/veolms/pull/279"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-blue-400 hover:text-blue-300 underline decoration-blue-400/60 underline-offset-2"
+                        >
+                          PR #279
+                        </a>
+                        ).
+                      </li>
+                      <li>
+                        Implemented Step-Up Session Verification (
+                        <a
+                          href="https://github.com/veolms/veolms/pull/307"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-blue-400 hover:text-blue-300 underline decoration-blue-400/60 underline-offset-2"
+                        >
+                          PR #307
+                        </a>
+                        ).
+                      </li>
+                    </ul>
+                  </div>
+                </GradientBorder>
+              </Tilt>
+            </motion.div>
             <motion.div
               initial={{opacity: 0, x: 0, y: 50}}
               whileInView={{opacity: 1, x: 0, y: 0}}
